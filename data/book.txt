@@ -1,0 +1,8 @@
+LightHTML Demo Book
+A short chapter
+This paragraph explains how a tiny markup tree can still represent a document.
+    This line is intentionally indented to become a quotation block.
+Another ordinary paragraph that stays longer than twenty characters.
+Tiny note
+    Another quoted fragment to show repeated structure.
+Final paragraph for the sample book layout.
